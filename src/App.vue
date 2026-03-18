@@ -1,6 +1,6 @@
 <template>
 
-  <div >
+  <div>
 
   <nav class="navbar navbar-expand-lg " style="background-color: #608ef1;">
   <div class="container">
@@ -14,7 +14,13 @@
           <a class="nav-link active" aria-current="page" href="/">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Product</a>
+          <a class="nav-link" href="/product_api">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/product_list">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/gold">Gold</a>
         </li>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
